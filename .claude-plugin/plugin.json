@@ -1,0 +1,19 @@
+{
+  "name": "menopause-libido-starter",
+  "displayName": "Menopause Libido & Testosterone Guide - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction for women in perimenopause and menopause in Canada and the United States to the changes in sexual desire that many women notice: spontaneous and responsive desire, how common low desire is, why it happens, when it is a problem and when it is not, and the warning signs that need a doctor. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-libido-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-libido-starter/issues",
+  "keywords": [
+    "menopause",
+    "libido",
+    "sexual health",
+    "testosterone",
+    "perimenopause",
+    "women's health"
+  ]
+}
